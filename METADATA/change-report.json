@@ -1,0 +1,64 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "json-c",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "0.18-1",
+        "old": "0.18-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "json-c",
+        "old": "json-c"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "0.18",
+        "old": "0.18"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 2,
+      "old_total": 2,
+      "removed": [],
+      "unchanged": [
+        "json-c-0.18-20240915.tar.gz",
+        "json-c-0.18-utf8-validation.patch"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "100318015ac1ffe44e18cc20fbf3e4ada2ffa1f0dce708488215e85a17d7556b",
+      "exists_in_core": true,
+      "new_sha256": "100318015ac1ffe44e18cc20fbf3e4ada2ffa1f0dce708488215e85a17d7556b",
+      "old_lock_sha256": "100318015ac1ffe44e18cc20fbf3e4ada2ffa1f0dce708488215e85a17d7556b"
+    },
+    "spec_file": "json-c.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "json-c",
+  "run_id": "20260427T175349Z"
+}

@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/json-c/json-c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "json-c",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "json-c"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.18-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "100318015ac1ffe44e18cc20fbf3e4ada2ffa1f0dce708488215e85a17d7556b"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "fc4d7024c8b2278e9752572fc0111c5b3554245be675afa84ad47e34a630d3b9"
+        }
+      ],
+      "purl": "pkg:rpm/json-c@0.18-1",
+      "type": "library",
+      "version": "0.18-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3112c1f25d39eca661fe3fc663431e130cc6e2f900c081738317fba49d29e298"
+        }
+      ],
+      "name": "json-c-0.18-20240915.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/json-c/json-c/archive/json-c-0.18-20240915.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "json-c-0.18-20240915.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0f2b2e8e98f4682f527dd00a7ef9a70d485b5d328aaa58f27b19ab34597f7628"
+        }
+      ],
+      "name": "json-c-0.18-utf8-validation.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/json-c/raw/rawhide/f/json-c-0.18-utf8-validation.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "json-c-0.18-utf8-validation.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/json-c/json-c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "json-c",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "json-c"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.18-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "100318015ac1ffe44e18cc20fbf3e4ada2ffa1f0dce708488215e85a17d7556b"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "fc4d7024c8b2278e9752572fc0111c5b3554245be675afa84ad47e34a630d3b9"
+        }
+      ],
+      "purl": "pkg:rpm/json-c@0.18-1",
+      "type": "library",
+      "version": "0.18-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

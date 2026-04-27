@@ -1,0 +1,115 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:json-c:json-c:*:*:*:*:*:*:*:*",
+      "reason": "github json-c/json-c"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "cmake",
+      "doxygen",
+      "gcc",
+      "ninja-build"
+    ],
+    "Requires": [
+      "json-c(x86-64) = 0.18-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/json-c@0.18-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "fc4d7024c8b2278e9752572fc0111c5b3554245be675afa84ad47e34a630d3b9",
+  "metadata_format": 2,
+  "package_dir": "json-c",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/json-c.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "json-c-0.18-20240915.tar.gz",
+        "gost12": "1fd6ecdd8dc2a0da995a7013d128db9760d6a283cea502b75bb1301d7d5d5d5e",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "json-c-0.18-20240915.tar.gz",
+        "remote_url": "https://github.com/json-c/json-c/archive/json-c-0.18-20240915.tar.gz",
+        "sha256": "3112c1f25d39eca661fe3fc663431e130cc6e2f900c081738317fba49d29e298",
+        "size": 401874,
+        "token": "https://github.com/json-c/json-c/archive/json-c-0.18-20240915.tar.gz",
+        "wanted": "json-c-0.18-20240915.tar.gz"
+      },
+      {
+        "dst_name": "json-c-0.18-utf8-validation.patch",
+        "gost12": "5ae3dc24fa9fb98a51a8a2a4ae01d1aad44a1bb3a8283d65c1a5362f1b99cbb3",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "json-c-0.18-utf8-validation.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/json-c/raw/rawhide/f/json-c-0.18-utf8-validation.patch",
+        "sha256": "0f2b2e8e98f4682f527dd00a7ef9a70d485b5d328aaa58f27b19ab34597f7628",
+        "size": 542,
+        "token": "https://src.fedoraproject.org/rpms/json-c/raw/rawhide/f/json-c-0.18-utf8-validation.patch",
+        "wanted": "json-c-0.18-utf8-validation.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 1,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.18-1",
+    "gost12": "785f33d901747272947e156ea03a5f1ceb537b5f9b5795d85f9e8e3bf44b2ee3",
+    "license": "MIT",
+    "name_tag": "json-c",
+    "preprocessed_sha256": "6d4182b3aad9beeabe5b7036560f67ccc3433dd6bd35fe4cb36e567e77efc717",
+    "release": "1",
+    "sha256": "100318015ac1ffe44e18cc20fbf3e4ada2ffa1f0dce708488215e85a17d7556b",
+    "summary": "JSON implementation in C",
+    "url": "https://github.com/json-c/json-c",
+    "version": "0.18"
+  },
+  "upstream_hints": {
+    "github": [
+      "json-c/json-c"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "src.fedoraproject.org"
+    ]
+  }
+}
